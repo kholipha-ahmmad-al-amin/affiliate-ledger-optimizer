@@ -1,0 +1,17 @@
+{
+  "number": 278,
+  "name": "affiliate-ledger-optimizer",
+  "title": "Affiliate Ledger Optimizer",
+  "niche": "affiliate conversion reconciliation",
+  "target_user": "marketing analysts",
+  "primary_skill": "SQL reconciliation",
+  "secondary_skills": "Optimizer, validation, documentation, privacy-aware sample data",
+  "stack": "sql",
+  "kind": "sql",
+  "workflow": "choose a better allocation or sequence under constraints for affiliate conversion reconciliation.",
+  "input_data": "items, costs, and constraints",
+  "expected_output": "recommended allocation and tradeoffs",
+  "uniqueness": "Domain affiliate-ledger addresses affiliate conversion reconciliation; workflow optimizer uses a different input and output from every other domain-workflow pair.",
+  "domain_index": 28,
+  "workflow_index": 8
+}
